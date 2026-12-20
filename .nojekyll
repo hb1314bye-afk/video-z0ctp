@@ -1,0 +1,18 @@
+﻿<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>视频直链</title>
+<style>body{font-family:system-ui,sans-serif;max-width:760px;margin:40px auto;padding:0 16px;line-height:1.7}code{background:#f2f2f2;padding:2px 6px;border-radius:4px}</style></head>
+<body><h1>视频直链（GitHub Pages，国内直连）</h1>
+<ul>
+<li><a href="douyin-lamb-4k-hevc.mp4">抖音羊肉舞 4K HEVC 60fps（52.98MB）</a></li>
+<li><a href="douyin-lamb-1080p-h264.mp4">抖音羊肉舞 1080p H.264 30fps（26.11MB）</a></li>
+<li><a href="douyin-handdance-4k-hevc.mp4">抖音手势舞 4K HEVC 60fps（5.43MB）</a></li>
+<li><a href="douyin-handdance-1080p-h264.mp4">抖音手势舞 1080p H.264 30fps（2.91MB）</a></li>
+<li><a href="douyin-lengliangmeng-1080p-h264.mp4">抖音冷脸萌 1080p H.264（2.23MB）</a></li>
+<li><a href="shorts-4k60-vp9.mp4">Shorts 4K60 VP9（28.46MB）</a></li>
+<li><a href="shorts-1080p60-h264.mp4">Shorts 1080p60 H.264（6.28MB）</a></li>
+<li><a href="shorts-4k-h264-iphone.mp4">Shorts 4K H.264（iPhone 兼容，24.46MB）</a></li>
+<li><a href="shorts-4k-hevc.mp4">Shorts 4K HEVC（36.50MB）</a></li>
+<li><a href="shorts2-1080p30-h264.mp4">Shorts2 1080p30 H.264（2.03MB）</a></li>
+<li><a href="shorts2-1080p30-vp9.mp4">Shorts2 1080p30 VP9（3.55MB）</a></li>
+</ul>
+</body></html>
